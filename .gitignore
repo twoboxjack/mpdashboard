@@ -1,0 +1,10 @@
+.env
+node_modules/
+data/weekly/
+data/raw/
+data/analyzed/
+data/insights.json
+data/status.json
+__pycache__/
+*.pyc
+.DS_Store
